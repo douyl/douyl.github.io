@@ -20,5 +20,6 @@ authors:
   - Zhiming Cui
   - Dinggang Shen
 links:
+  Paper: https://papers.miccai.org/miccai-2026-sat/DGM4MICCAI_009.html
   Code: https://github.com/douyl/BrainDiff
 ---

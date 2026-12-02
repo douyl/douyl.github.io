@@ -16,5 +16,6 @@ authors:
   - Qian Wang
   - Zhiming Cui
 links:
+  Paper: https://papers.miccai.org/miccai-2026/0644-Paper0683.html
   Code: https://github.com/ShanghaiTech-IMPACT/MedTriFlow
 ---

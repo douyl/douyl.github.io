@@ -16,5 +16,6 @@ authors:
   - Guangying Song
   - Zhiming Cui
 links:
+  Paper: https://papers.miccai.org/miccai-2026/0745-Paper2224.html
   Code: https://github.com/ShanghaiTech-IMPACT/OrthoFlow
 ---

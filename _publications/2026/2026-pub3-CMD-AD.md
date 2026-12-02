@@ -20,5 +20,6 @@ authors:
   - Zhiming Cui#
   - Dinggang Shen#
 links:
+  Paper: https://papers.miccai.org/miccai-2026/0175-Paper1174.html
   Code: https://github.com/yizhixiaolinya/Code-MICCAI2026_fMRI-EEG
 ---
